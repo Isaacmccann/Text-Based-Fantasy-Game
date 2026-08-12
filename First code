@@ -1,0 +1,115 @@
+print("Welcome!")
+import time
+time.sleep(2.5)
+print()
+print()
+
+
+name = input("Choose your name: ")
+print()
+import random
+welcome_messages = [
+    "A glorious name!",
+    "A name for the ages!",
+    "A fitting name for a fine warrior!"
+]
+
+message = (random.choice(welcome_messages))
+print(message)
+    
+input()
+
+print("""Now, it's time to pick your faction. Choose wisely, 
+once you have chosen you will be unable to switch your 
+allegience.""")
+input()
+
+print("Red   Blue   Green   Yellow")
+print()
+faction = input("Faction: ")
+print()
+
+faction_confirmed = ("The warrior %s has chosen the %s faction!")
+print(faction_confirmed % (name, faction))
+input()
+
+print("Which clothes would you like to wear?")
+print()
+print("Chain mail   Plate armour   Cloak   Bear pelt")
+print()
+clothes = input("Clothes: ")
+print()
+
+clothes_confirmed = ("%s equipped: %s")
+print(clothes_confirmed % (name, clothes))
+input()
+time.sleep(2.5)
+print("""
+
+
+""")
+print("""
+
+
+
+
+
+
+
+Let the campaign begin!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+""")
+
+time.sleep(2.5)
+print("""
+
+
+""")
+
+basecamp_arrival = ("""%s arrives at basecamp. 
+
+There are many places to choose from...
+
+""")
+print(basecamp_arrival % (name))
+print()
+time.sleep(2.0)
+print("""Where would you like to begin?
+
+Pavilion   Supplies   Armoury   Depository""")
+print()
+
+def first_action():
+    place = input("")
+    print()
+    
+    if place == "Pavilion":
+        print (name + " entered the Pavilion")
+        
+    elif place == "Supplies":
+        print(name + " entered Supplies")
+        
+    elif place == "Armoury":
+        print(name + " entered the Armoury")
+        
+    elif place == "Depository": 
+        print(name + " entered the Depository")
+    
+    else:
+        print("Invalid")
+        
+first_action()
+        
